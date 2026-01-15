@@ -1,0 +1,20 @@
+name: energia_publica_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - sqlalchemy
+    - psycopg2-binary
+    - pandas
+    - streamlit
+    - python-dotenv
+    - pydantic
+    - langchain
+    - langchain-community
+    - langchain-openai
+    - pytesseract
+    - pypdf
+    - plotly
